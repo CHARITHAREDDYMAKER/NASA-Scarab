@@ -37,5 +37,11 @@ cd frontend && npm install && npm run dev
 ## Data
 NASA FIRMS active fire products: MODIS Collection 6.1 (Terra/Aqua), VIIRS 375 m (Suomi NPP, NOAA-20). Source: https://www.earthdata.nasa.gov/data/tools/firms
 
+## Transfer note
+
+This copy contains the project source, documentation, frontend, backend, pipeline scripts, and smaller data assets. Thirty-two source files larger than 1 MB were not transferred by the available GitHub connection: these include the larger yearly Parquet data partitions and several demo screenshots / the PDF slide deck. The live API and full historical data view may therefore need those original files restored or the data pipeline rerun before they work exactly as in the source repository.
+
+Contributor names and task-role records are retained as attribution for the work documented in the source repository. Delta is identified as the project team; existing contributors have not been relabelled.
+
 ## Use of AI
 Claude Code (Anthropic) assisted with planning, code generation and documentation. The team reviewed, ran and tested all output.
